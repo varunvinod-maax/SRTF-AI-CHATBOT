@@ -1,0 +1,5 @@
+{
+  "name": "SRTF AI Chatbot",
+  "description": "A chatbot that prioritizes shorter queries using the Shortest Remaining Time First (SRTF) scheduling algorithm, ensuring quick responses for simple tasks while managing complex ones.",
+  "requestFramePermissions": []
+}
